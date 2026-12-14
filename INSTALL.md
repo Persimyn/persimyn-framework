@@ -1,7 +1,7 @@
 # Installing and updating Persimyn
 
 This file is for an AI assistant. A person has asked you to install or
-update Persimyn (version 2026.12.2) in their project folder. Follow it step
+update Persimyn (version 2026.12.3) in their project folder. Follow it step
 by step.
 
 **The rule that governs everything below: you change only what Persimyn
@@ -113,7 +113,9 @@ recognises them by hash.
 The project's `AGENTS.md` has a managed block.
 
 1. Read the installed version from the begin marker. Show the person the
-   `CHANGELOG.md` entries newer than it.
+   `CHANGELOG.md` entries newer than it. If it isn't a date version (a
+   development build says `version=dev`), you can't tell which entries are
+   new: show them all, and say why.
 2. Recompute the block's hash and compare it with the one in the begin
    marker. The definition, exactly:
 
@@ -147,4 +149,6 @@ The project's `AGENTS.md` has a managed block.
    `CHECKSUMS` entry for the same file under `framework/rules/`. A mismatch
    is reported, not silently fixed.
 3. Report what changed, file by file, and what you left alone.
-4. Don't commit unless the person asks.
+4. If you worked from a zip the person put in the project folder, offer to
+   delete it, so it isn't committed by mistake. Delete it only on a yes.
+5. Don't commit unless the person asks.

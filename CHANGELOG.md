@@ -4,6 +4,21 @@ Each entry says what changed and **what to check in your record**. An update
 shows you the entries newer than your installed version and changes none of
 your documents.
 
+## 2026.12.3
+
+- **No build date in the block.** The line "These rules were written here
+  on …" is gone. In a release it gave the day the release was built, not
+  the day the rules reached your project, and it changed the block on every
+  release. The version line says which release you have.
+- **Updating from a development build.** `INSTALL.md` now says what to do
+  when the installed version is `dev`: show every changelog entry, and say
+  why.
+- **The zip after an install.** If the assistant worked from a zip you put
+  in the project folder, it now offers to delete it once it's done, so it
+  isn't committed by mistake.
+
+**What to check in your record:** nothing. The rules are unchanged.
+
 ## 2026.12.2
 
 - **Where the copy comes from.** `INSTALL.md` now says to get the framework

@@ -1,15 +1,14 @@
-<!-- persimyn:begin version=2026.12.2 sha256=df3b9b4f480e1b1ee34b6f0176020d61f946f9fe659e874a56b098cb52a00cf1 -->
+<!-- persimyn:begin version=2026.12.3 sha256=56caf97edb2c439c10ed5f911c2c63c28f381d0f23ee49766f3441b60aab2762 -->
 # Persimyn working rules
 
-**Persimyn version:** 2026.12.2 · updates:
+**Persimyn version:** 2026.12.3 · updates:
 https://github.com/michaelb1103/persimyn-framework
 
 Working instructions for any AI agent operating in this repository.
 
-These rules were written here on 2026-12-14 and are read automatically at
-session start by Claude Code, ChatGPT Work and other assistants that read
-`AGENTS.md`. This file is the mechanism — there is nothing else to
-install.
+These rules are read automatically at session start by Claude Code,
+ChatGPT Work and other assistants that read `AGENTS.md`. This file is the
+mechanism — there is nothing else to install.
 
 ## What this repository is
 
