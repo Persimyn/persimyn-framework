@@ -1,0 +1,59 @@
+# Persimyn
+
+Persimyn keeps the *why* of a project: what was chosen, who chose it, what
+was set aside and what would bring it back. It does this in plain Markdown
+files in the project's own folder, so any AI assistant you work with, and
+any person, can read the same record.
+
+Neither you nor your assistant remembers everything. Context gets
+compressed, sessions end, and you switch between assistants. Persimyn's
+working rules have the assistant offer to write down a choice while the
+reasoning is fresh, and only you settle it. Weeks later, a new session,
+another assistant or a colleague reads the same record you do, so you can
+be unsure out loud: talk through three options, build one, and keep the
+other two with the reason they lost.
+
+This is version 2026.12.1.
+
+## Install
+
+Open your project folder with your assistant and say:
+
+> Install Persimyn from https://github.com/michaelb1103/persimyn-framework
+> into this folder, following its INSTALL.md.
+
+To update an installed copy, say the same with *update* in place of
+*install*. The assistant reads [`INSTALL.md`](INSTALL.md), which tells it
+whether to install, adopt an existing `AGENTS.md`, or update, and asks you
+before it changes anything it doesn't own.
+
+## What it adds to a folder
+
+- `AGENTS.md`: Persimyn's working rules, as a block between
+  `<!-- persimyn:begin -->` and `<!-- persimyn:end -->` markers. The markers
+  record the version and a hash of the block, so an update can tell whether
+  anyone edited it. Anything you write below the end marker is yours.
+- `CLAUDE.md`: a short file that pulls in `AGENTS.md` for Claude Code.
+- `.persimyn/rules/`: two procedure files the rules point to. Persimyn owns
+  them and replaces them on update.
+- `docs/` with four folders (`decisions`, `foundation`, `explorations`,
+  `raw`), each with a short README, and an empty `decisions/INDEX.md`. These
+  are created only where missing. If `decisions/` already holds decisions
+  but no index, the empty index is left out, since it would say nothing is
+  decided; the assistant offers to draft one instead.
+- A `README.md` template, only if the project has none. The rules offer to
+  fill it in once you've said what the project is. `NEXT_STEPS.md` isn't
+  installed: the rules create it when a plan is agreed.
+
+An install or update never touches the content of your `docs/` folders, and
+never touches anything below the managed block in `AGENTS.md`.
+
+## Assistants
+
+Used with Claude Code and ChatGPT Work. Other assistants that read
+`AGENTS.md` may work. An assistant that reads only the first part of
+`AGENTS.md` isn't supported: the rules are written to be read whole.
+
+## Licence
+
+MIT. See [`LICENSE`](LICENSE).
