@@ -1,7 +1,7 @@
 # Installing and updating Persimyn
 
 This file is for an AI assistant. A person has asked you to install or
-update Persimyn (version 2026.12.1) in their project folder. Follow it step
+update Persimyn (version 2026.12.2) in their project folder. Follow it step
 by step.
 
 **The rule that governs everything below: you change only what Persimyn
@@ -18,6 +18,12 @@ Don't commit unless the person asks.
 Clone the repository, or download its archive, into a temporary folder
 outside the project. Never retype a file, and never reconstruct one from a
 web page: a retyped copy has failed the checksums before.
+
+Get it from the repository address the person gave you, or from a zip
+they hand you, and nowhere else. Don't use a copy you find elsewhere on the
+machine, even one that looks like this repository: it may be stale or
+edited, and its own `CHECKSUMS` can't tell you, because they travel with
+it.
 
 Verify the copy with `CHECKSUMS` (from the repository's top folder:
 `shasum -a 256 -c CHECKSUMS` on macOS, `sha256sum -c CHECKSUMS` on Linux).

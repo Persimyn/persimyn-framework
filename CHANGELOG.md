@@ -4,6 +4,18 @@ Each entry says what changed and **what to check in your record**. An update
 shows you the entries newer than your installed version and changes none of
 your documents.
 
+## 2026.12.2
+
+- **Where the copy comes from.** `INSTALL.md` now says to get the framework
+  only from the repository address you gave, or from a zip you hand over,
+  never from a copy the assistant finds elsewhere on your machine. A local
+  copy may be stale or edited, and its `CHECKSUMS` travel with it, so they
+  can't show that. In testing, an assistant that couldn't reach GitHub
+  installed from a clone it found on disk instead of asking for the zip.
+
+**What to check in your record:** nothing. This release changes how the
+framework is installed, not the rules.
+
 ## 2026.12.1
 
 First version of the framework as a repository, written against the

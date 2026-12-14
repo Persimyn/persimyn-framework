@@ -13,7 +13,7 @@ another assistant or a colleague reads the same record you do, so you can
 be unsure out loud: talk through three options, build one, and keep the
 other two with the reason they lost.
 
-This is version 2026.12.1.
+This is version 2026.12.2.
 
 ## Install
 
