@@ -13,7 +13,7 @@ another assistant or a colleague reads the same record you do, so you can
 be unsure out loud: talk through three options, build one, and keep the
 other two with the reason they lost.
 
-This is version 2026.12.3.
+This is version 2026.12.4.
 
 ## Install
 
@@ -34,8 +34,10 @@ before it changes anything it doesn't own.
   record the version and a hash of the block, so an update can tell whether
   anyone edited it. Anything you write below the end marker is yours.
 - `CLAUDE.md`: a short file that pulls in `AGENTS.md` for Claude Code.
-- `.persimyn/rules/`: two procedure files the rules point to. Persimyn owns
-  them and replaces them on update.
+- `.persimyn/rules/`: procedure files the rules point to, read when they
+  apply: writing a decision, keeping `NEXT_STEPS.md`, starting a project,
+  and the two status flags with steps of their own. Persimyn owns them and
+  replaces them on update.
 - `docs/` with four folders (`decisions`, `foundation`, `explorations`,
   `raw`), each with a short README, and an empty `decisions/INDEX.md`. These
   are created only where missing. If `decisions/` already holds decisions
@@ -50,8 +52,9 @@ never touches anything below the managed block in `AGENTS.md`.
 
 ## Assistants
 
-Used with Claude Code and ChatGPT Work. Other assistants that read
-`AGENTS.md` may work. An assistant that reads only the first part of
+Tested in Claude Code, ChatGPT Work and Antigravity, with each assistant's
+recommended model. Other assistants that read `AGENTS.md` may work, and
+smaller models may follow the rules less reliably. An assistant that reads only the first part of
 `AGENTS.md` isn't supported: the rules are written to be read whole.
 
 ## Licence

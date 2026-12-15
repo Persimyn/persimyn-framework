@@ -1,6 +1,6 @@
 # The `needs-evidence` loop (Persimyn)
 
-Part of Persimyn's working rules, version 2026.12.3. `AGENTS.md` sends
+Part of Persimyn's working rules, version 2026.12.4. `AGENTS.md` sends
 you here when this procedure applies. This file is replaced when
 Persimyn updates; don't edit it.
 
@@ -9,7 +9,7 @@ Persimyn updates; don't edit it.
 One of two flags you can raise, clear, and check without a sweep of the
 whole corpus. Of the other two, `needs-reconciliation` depends on
 cross-document detection this project may not have, and `retired` is raised
-when a decision is replaced (see *Writing into the record* in `AGENTS.md`).
+when a decision is replaced (see `.persimyn/rules/writing-decisions.md`).
 
 **Raise it, in-session,** when you attempt a decision in a document under
 `docs/decisions/` and stall for a specific, named fact — not for "more

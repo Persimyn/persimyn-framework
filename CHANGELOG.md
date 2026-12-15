@@ -4,6 +4,26 @@ Each entry says what changed and **what to check in your record**. An update
 shows you the entries newer than your installed version and changes none of
 your documents.
 
+## 2026.12.4
+
+- **A shorter block.** The rules in `AGENTS.md` go from 340 lines to 186,
+  leaving more room for your own instructions below them. Three sections
+  move into `.persimyn/rules/`, unchanged, and the block says when to read
+  each: `writing-decisions.md` (writing, amending and retiring decisions),
+  `next-steps.md` (keeping `NEXT_STEPS.md`) and `starting.md` (a new
+  project, and material someone gives you). The rest is reworded more
+  briefly, with the same rules.
+- **Asking, not guessing, about a "no".** When a decision sets something
+  aside and nobody said what kind of "no" it is or what would reopen it,
+  the assistant now asks rather than picking one.
+- **One name per person.** If the person deciding already appears in an
+  `owner:` line, the assistant uses that name exactly, so different
+  assistants don't record the same person under different names.
+
+**What to check in your record:** nothing needs changing. If different
+names for the same person already appear in your `owner:` lines, you may
+want to make them match.
+
 ## 2026.12.3
 
 - **No build date in the block.** The line "These rules were written here
