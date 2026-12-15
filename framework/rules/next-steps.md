@@ -1,6 +1,6 @@
 # Keeping `NEXT_STEPS.md` (Persimyn)
 
-Part of Persimyn's working rules, version 2026.12.4. `AGENTS.md` sends
+Part of Persimyn's working rules, version 2026.12.5. `AGENTS.md` sends
 you here when this procedure applies. This file is replaced when
 Persimyn updates; don't edit it.
 

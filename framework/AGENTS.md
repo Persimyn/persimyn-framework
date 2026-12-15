@@ -1,8 +1,8 @@
-<!-- persimyn:begin version=2026.12.4 sha256=26b7a2887c3a05e1952742f27a934f0b5aaa61dad8d471e4254dfb2a185d7b11 -->
+<!-- persimyn:begin version=2026.12.5 sha256=bb5f4df5e879964e7510f298631b18a57f001bb70fdbf48159128abb193d5d05 -->
 # Persimyn working rules
 
-**Persimyn version:** 2026.12.4 · updates:
-https://github.com/michaelb1103/persimyn-framework
+**Persimyn version:** 2026.12.5 · updates:
+https://github.com/persimyn/persimyn-framework
 
 Working instructions for any AI agent in this repository, read at session
 start by Claude Code, ChatGPT Work and other assistants that read

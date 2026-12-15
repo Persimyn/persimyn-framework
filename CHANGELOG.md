@@ -4,6 +4,13 @@ Each entry says what changed and **what to check in your record**. An update
 shows you the entries newer than your installed version and changes none of
 your documents.
 
+## 2026.12.5
+
+- **A new address.** Persimyn moved to
+  https://github.com/persimyn/persimyn-framework. The old address still
+  redirects, and this update writes the new one into your `AGENTS.md`.
+  Nothing to check in your record.
+
 ## 2026.12.4
 
 - **A shorter block.** The rules in `AGENTS.md` go from 340 lines to 186,
