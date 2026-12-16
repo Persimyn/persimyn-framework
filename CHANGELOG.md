@@ -4,6 +4,15 @@ Each entry says what changed and **what to check in your record**. An update
 shows you the entries newer than your installed version and changes none of
 your documents.
 
+## 2026.12.8
+
+- **An issue form.** Reports on GitHub now use a short form: which
+  assistant and model, which Persimyn version, what you were doing, and
+  what happened. It lives in the repository and isn't installed into
+  projects.
+- **README.** Links to persimyn.com for an example of a saved decision.
+- No change to the rules. Nothing to check in your record.
+
 ## 2026.12.7
 
 - **README wording.** The README now says Persimyn records what was

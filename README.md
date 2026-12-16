@@ -13,7 +13,11 @@ another assistant or a colleague reads the same record you do, so you can
 be unsure out loud: talk through three options, build one, and keep the
 other two with the reason they lost.
 
-This is version 2026.12.7.
+[persimyn.com](https://persimyn.com) shows an example: a conversation, the
+decision file it saved, and the same decision coming back three months
+later.
+
+This is version 2026.12.8.
 
 ## Install
 
@@ -57,6 +61,6 @@ recommended model. Other assistants that read `AGENTS.md` may work, and
 smaller models may follow the rules less reliably. An assistant that reads only the first part of
 `AGENTS.md` isn't supported: the rules are written to be read whole.
 
-## Licence
+## License
 
 MIT. See [`LICENSE`](LICENSE).

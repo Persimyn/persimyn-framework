@@ -1,0 +1,53 @@
+name: Tried Persimyn with an assistant
+description: Report what happened when your AI assistant installed, updated or followed Persimyn's rules.
+title: "[Assistant]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying Persimyn. Reports like this show how it works in assistants and setups we haven't tested. Please leave out anything private from your project.
+  - type: input
+    id: assistant
+    attributes:
+      label: Assistant and model
+      description: For example, Claude Code with its default model, or Cursor with a model you picked.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Persimyn version
+      description: The version in your AGENTS.md's begin marker, or the one you tried to install.
+    validations:
+      required: true
+  - type: dropdown
+    id: step
+    attributes:
+      label: What were you doing?
+      options:
+        - Installing
+        - Updating
+        - Recording a decision
+        - Reading the record in a new conversation or another assistant
+        - Working with other people on the same project
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened instead
+      description: The assistant's own words help most. Paste the relevant part of its reply if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Anything else about your setup
+      description: For example, how the project is shared (GitHub, a synced folder) or whether it already had an AGENTS.md.
