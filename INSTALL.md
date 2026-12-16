@@ -1,7 +1,7 @@
 # Installing and updating Persimyn
 
 This file is for an AI assistant. A person has asked you to install or
-update Persimyn (version 2026.12.5) in their project folder. Follow it step
+update Persimyn (version 2026.12.6) in their project folder. Follow it step
 by step.
 
 **The rule that governs everything below: you change only what Persimyn

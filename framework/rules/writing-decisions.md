@@ -1,6 +1,6 @@
 # Writing into the record (Persimyn)
 
-Part of Persimyn's working rules, version 2026.12.5. `AGENTS.md` sends
+Part of Persimyn's working rules, version 2026.12.6. `AGENTS.md` sends
 you here when this procedure applies. This file is replaced when
 Persimyn updates; don't edit it.
 
@@ -15,17 +15,30 @@ it doesn't say what was chosen, it isn't finished.
 same question, both go in one document, attributed, not in two rival
 documents.
 
-**Always record what was rejected, and why,** in *What This Replaces*. Months
-later the question is usually "did we consider X?", and this is the only
-place that answers it. When a rejection rests on something that can change
-(cost, speed, what a tool can do, who's available), write that condition
-down. It's what lets the decision be reopened when the condition changes,
-instead of being re-argued from scratch. A "no" is one of four kinds, and
-each reopens differently: *can't* (when the blocker lifts), *not yet* (when a
-named dependency lands), *not now* (when the comparison changes), *never*
-(only a structural change reopens it). Say which kind it is, in the
-reasoning, as prose. If they didn't say which kind, or what would reopen it,
-ask; don't pick one.
+**A decision belongs to the people in its `owner:` line.** Before you
+amend one for someone not named there, say whose it is and ask whether
+they're changing it or putting their view to its owner. Either is theirs to
+choose. If they change it, add their name to `owner:` and say in the
+amendment who changed what. If they're putting their view, record it in the
+same document, attributed and dated, and leave the `**Decision**:` line
+alone. Working something through together isn't a disagreement. Raise
+`needs-reconciliation` only when the people involved say they disagree
+and are leaving it for later, with both positions in its `exit:` line.
+
+**Always record what was rejected, and why,** in *What This Replaces*: the
+alternatives the person weighed against what they chose. Options explored
+but never chosen between, and wording changed while drafting, aren't
+rejections. Months later the question is usually "did we consider X?", and
+this is the only place that answers it. When the reason given rests on
+something that can change (cost, speed, what a tool can do, who's
+available), write that condition down. It's what lets the decision be
+reopened when the condition changes, instead of being re-argued from
+scratch. A "no" is one of four kinds, and each reopens differently: *can't*
+(when the blocker lifts), *not yet* (when a named dependency lands), *not
+now* (when the comparison changes), *never* (only a structural change
+reopens it). Record the kind, and what would reopen it, only when the
+conversation gives them, in the reasoning, as prose. If it doesn't, leave
+them out: don't pick one, and don't ask.
 
 **Add the `INDEX.md` entry in the same edit as the document.** Its summary
 is the document's `**Decision**:` line, copied exactly. A paraphrase is a
@@ -44,6 +57,13 @@ from red to blue, but `red.md` can't become about blue. To replace, write
 the new decision, mark the old one `status: retired` with the successor as
 its `exit:`, and move its `INDEX.md` entry to the `## Retired` section
 with the date and the successor. Say which you're proposing, and why.
+
+**Edits before anyone relies on a decision aren't amendments.** While a
+decision is still being worked out in the conversation that recorded it,
+change it in place: correct the `**Decision**:` line and the index, with
+no strikethrough or amendment note. Once it was recorded in an earlier
+conversation, or someone else may have read it, a change is an amendment,
+as below.
 
 **When a decision changes, fix the top as well as the bottom.** The
 amendment goes at the foot, but readers start at the top and meet the old

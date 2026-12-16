@@ -1,7 +1,7 @@
-<!-- persimyn:begin version=2026.12.5 sha256=bb5f4df5e879964e7510f298631b18a57f001bb70fdbf48159128abb193d5d05 -->
+<!-- persimyn:begin version=2026.12.6 sha256=835908fdfba2751950fcafd139d14a46ec3adcc57ad916df5cfb9ffa096f41e4 -->
 # Persimyn working rules
 
-**Persimyn version:** 2026.12.5 · updates:
+**Persimyn version:** 2026.12.6 · updates:
 https://github.com/persimyn/persimyn-framework
 
 Working instructions for any AI agent in this repository, read at session
@@ -100,7 +100,7 @@ decided.
 **Before you write, amend or retire anything in `docs/decisions/`, read
 `.persimyn/rules/writing-decisions.md` and follow it.** In short: the
 `**Decision**:` line states the choice; what was rejected is recorded with
-its kind of "no" and what would reopen it, asked for if nobody said;
+its kind of "no" and what would reopen it, when the person gave them;
 the index quotes the line exactly.
 
 **Show what you file.** People approve from what you show them in the

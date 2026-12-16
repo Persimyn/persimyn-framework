@@ -4,6 +4,28 @@ Each entry says what changed and **what to check in your record**. An update
 shows you the entries newer than your installed version and changes none of
 your documents.
 
+## 2026.12.6
+
+- **Fewer questions about a "no".** When a decision sets something aside,
+  the assistant records its kind of "no" and what would reopen it only if
+  you said them, and no longer asks when you didn't. Options you only
+  explored, and wording changed while drafting, aren't recorded as
+  rejected. Nothing to check in your record, though earlier decisions may
+  carry "still unspecified" lines from the old question; they can stay or
+  go.
+
+- **Asking before changing someone else's decision.** Before amending a
+  decision whose `owner:` line names someone else, the assistant says whose
+  it is and asks whether you're changing it or putting your view to them.
+  Either is your choice. `needs-reconciliation` is raised only when the
+  people involved say they disagree and are leaving it for later.
+
+- **No amendments for changes made while drafting.** A decision changed in
+  the same conversation that recorded it is edited in place, without
+  strikethrough or an amendment note. Once it was recorded in an earlier
+  conversation, or someone else may have read it, changes are amendments,
+  as before.
+
 ## 2026.12.5
 
 - **A new address.** Persimyn moved to
