@@ -4,6 +4,13 @@ Each entry says what changed and **what to check in your record**. An update
 shows you the entries newer than your installed version and changes none of
 your documents.
 
+## 2026.12.7
+
+- **README wording.** The README now says Persimyn records what was
+  decided, who decided it and why, the alternatives set aside, and any
+  conditions you give for reconsidering them, matching the rules since
+  2026.12.6. No change to the rules. Nothing to check in your record.
+
 ## 2026.12.6
 
 - **Fewer questions about a "no".** When a decision sets something aside,

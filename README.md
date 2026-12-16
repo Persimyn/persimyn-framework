@@ -1,9 +1,9 @@
 # Persimyn
 
-Persimyn keeps the *why* of a project: what was chosen, who chose it, what
-was set aside and what would bring it back. It does this in plain Markdown
-files in the project's own folder, so any AI assistant you work with, and
-any person, can read the same record.
+Persimyn keeps a record of each decision, who made it and why. It also
+captures the alternatives you set aside and any conditions you give for
+reconsidering them. The record lives in plain Markdown files in your
+project folder, where you and your assistants can read it.
 
 Neither you nor your assistant remembers everything. Context gets
 compressed, sessions end, and you switch between assistants. Persimyn's
@@ -13,7 +13,7 @@ another assistant or a colleague reads the same record you do, so you can
 be unsure out loud: talk through three options, build one, and keep the
 other two with the reason they lost.
 
-This is version 2026.12.6.
+This is version 2026.12.7.
 
 ## Install
 

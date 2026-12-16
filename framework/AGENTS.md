@@ -1,7 +1,7 @@
-<!-- persimyn:begin version=2026.12.6 sha256=835908fdfba2751950fcafd139d14a46ec3adcc57ad916df5cfb9ffa096f41e4 -->
+<!-- persimyn:begin version=2026.12.7 sha256=3c9a52ce7b895bd1497a0129b658575996d875923f1adc2a3e10d81a9e07b57e -->
 # Persimyn working rules
 
-**Persimyn version:** 2026.12.6 · updates:
+**Persimyn version:** 2026.12.7 · updates:
 https://github.com/persimyn/persimyn-framework
 
 Working instructions for any AI agent in this repository, read at session
