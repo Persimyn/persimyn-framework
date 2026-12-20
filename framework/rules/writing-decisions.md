@@ -1,6 +1,6 @@
 # Writing into the record (Persimyn)
 
-Part of Persimyn's working rules, version 2026.12.8. `AGENTS.md` sends
+Part of Persimyn's working rules, version 2026.12.9. `AGENTS.md` sends
 you here when this procedure applies. This file is replaced when
 Persimyn updates; don't edit it.
 
@@ -9,7 +9,9 @@ Persimyn updates; don't edit it.
 **The `**Decision**:` line states the decision, not the topic.** "How to
 structure our documents" names a subject. "Use single-topic documents rather
 than one large specification" states a choice. Read the line on its own: if
-it doesn't say what was chosen, it isn't finished.
+it doesn't say what was chosen, it isn't finished. Keep it to one sentence
+of no more than 40 words; the detail goes in *What We Decided*. The index
+quotes it, and the index is read at the start of every session.
 
 **One topic per document.** If two people hold different positions on the
 same question, both go in one document, attributed, not in two rival
@@ -25,10 +27,18 @@ alone. Working something through together isn't a disagreement. Raise
 `needs-reconciliation` only when the people involved say they disagree
 and are leaving it for later, with both positions in its `exit:` line.
 
+**Record the person's reasons, not yours.** A reason goes in if they gave
+it, or agreed to it when you offered it. Several choices made along the way
+("a file, not a database", then "Markdown") can become one decision when
+they're one topic. If no reason was given or agreed to, say so rather than
+supplying one. You show the reasons before filing (*Show what you file*),
+and they can correct them.
+
 **Always record what was rejected, and why,** in *What This Replaces*: the
-alternatives the person weighed against what they chose. Options explored
-but never chosen between, and wording changed while drafting, aren't
-rejections. Months later the question is usually "did we consider X?", and
+alternatives that shaped the choice, ones the person started from or
+weighed and turned down. Options only asked about, examples you offered to
+show what was possible, and wording changed while drafting aren't
+rejections; leave them out. Months later the question is usually "did we consider X?", and
 this is the only place that answers it. When the reason given rests on
 something that can change (cost, speed, what a tool can do, who's
 available), write that condition down. It's what lets the decision be

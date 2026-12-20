@@ -4,6 +4,25 @@ Each entry says what changed and **what to check in your record**. An update
 shows you the entries newer than your installed version and changes none of
 your documents.
 
+## 2026.12.9
+
+- **Your reasons, not the assistant's.** Before filing a decision, the
+  assistant now shows the reasons it will record, and records only reasons
+  you gave or agreed to. If there are none, the record says so. An
+  alternative is recorded as set aside only if it shaped the choice.
+  Options you only asked about, and examples the assistant offered, are
+  left out, and the assistant tells you what it left out.
+- **Shorter decision lines.** A `**Decision**:` line is now one sentence
+  of 40 words or fewer, with the detail in the document. The index quotes
+  each line and is read at the start of every session, so long lines cost
+  context every time.
+- **README.** "Only you settle it" is now "wait for your yes": the rules
+  ask the assistant to wait, and nothing enforces it.
+- **What to check in your record:** nothing has to change. Earlier
+  decisions may include reasons the assistant supplied, or decision lines
+  over 40 words. They can stay as they are, or be trimmed the next time
+  you amend them.
+
 ## 2026.12.8
 
 - **An issue form.** Reports on GitHub now use a short form: which

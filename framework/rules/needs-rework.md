@@ -1,6 +1,6 @@
 # The `needs-rework` check (Persimyn)
 
-Part of Persimyn's working rules, version 2026.12.8. `AGENTS.md` sends
+Part of Persimyn's working rules, version 2026.12.9. `AGENTS.md` sends
 you here when this procedure applies. This file is replaced when
 Persimyn updates; don't edit it.
 

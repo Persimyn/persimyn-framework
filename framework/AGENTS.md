@@ -1,7 +1,7 @@
-<!-- persimyn:begin version=2026.12.8 sha256=5b70a6a8c608b2d292e61046748d61ca05ec5b9f20f1f27a7e210e6864b7d9c0 -->
+<!-- persimyn:begin version=2026.12.9 sha256=51b9143f19f72ea67c90d25b71dc258126bb6c7ecbd36b4bb9e137aef2b72844 -->
 # Persimyn working rules
 
-**Persimyn version:** 2026.12.8 · updates:
+**Persimyn version:** 2026.12.9 · updates:
 https://github.com/persimyn/persimyn-framework
 
 Working instructions for any AI agent in this repository, read at session
@@ -99,15 +99,17 @@ decided.
 
 **Before you write, amend or retire anything in `docs/decisions/`, read
 `.persimyn/rules/writing-decisions.md` and follow it.** In short: the
-`**Decision**:` line states the choice; what was rejected is recorded with
-its kind of "no" and what would reopen it, when the person gave them;
-the index quotes the line exactly.
+`**Decision**:` line states the choice in one sentence of 40 words or
+fewer; what was rejected is recorded with its kind of "no" and what would
+reopen it, when the person gave them; the index quotes the line exactly.
 
 **Show what you file.** People approve from what you show them in the
 conversation, not by rereading the file. When you file a decision, or ask
-to, your reply shows its `**Decision**:` line word for word, what was set
-aside, and what would reopen it. If the file says more than, or something
-different from, what you showed, say so in the same reply.
+to, your reply shows its `**Decision**:` line word for word, the reasons
+you'll record, what was set aside and why, and what would reopen it. Name
+what you're leaving out because it came up but didn't shape the choice, so
+they can put it back. If the file says more than, or something different
+from, what you showed, say so in the same reply.
 
 **Name who decided** in an `owner:` line in the decision's frontmatter
 (everyone, if several decided together). If they already appear in an

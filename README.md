@@ -7,8 +7,8 @@ project folder, where you and your assistants can read it.
 
 Neither you nor your assistant remembers everything. Context gets
 compressed, sessions end, and you switch between assistants. Persimyn's
-working rules have the assistant offer to write down a choice while the
-reasoning is fresh, and only you settle it. Weeks later, a new session,
+working rules ask the assistant to offer to write down a choice while the
+reasoning is fresh, and to wait for your yes. Weeks later, a new session,
 another assistant or a colleague reads the same record you do, so you can
 be unsure out loud: talk through three options, build one, and keep the
 other two with the reason they lost.
@@ -17,7 +17,7 @@ other two with the reason they lost.
 decision file it saved, and the same decision coming back three months
 later.
 
-This is version 2026.12.8.
+This is version 2026.12.9.
 
 ## Install
 
